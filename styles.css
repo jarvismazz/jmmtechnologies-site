@@ -72,6 +72,7 @@ figcaption{font-size:12px;color:var(--muted);padding:12px 3px}
 .reading .grid{grid-template-columns:1fr 1fr}
 .reading .legal-date,.meta{font-size:13px;color:var(--muted);margin-bottom:24px}
 .reading>h2{margin-top:35px}
+.reading>h3{margin-top:28px}
 .reading>p{margin-top:16px}
 .faq-list{border-top:1px solid var(--line)}
 details{border-bottom:1px solid var(--line)}
